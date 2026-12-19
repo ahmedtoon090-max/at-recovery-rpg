@@ -1,0 +1,22 @@
+{
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "rows": {
+    "idle": {
+      "row": 0,
+      "frames": 6
+    },
+    "cast": {
+      "row": 1,
+      "frames": 6
+    },
+    "hit": {
+      "row": 2,
+      "frames": 4
+    },
+    "victory": {
+      "row": 3,
+      "frames": 4
+    }
+  }
+}
