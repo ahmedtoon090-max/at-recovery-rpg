@@ -1,0 +1,49 @@
+name: at_recovery_rpg
+description: ATP Pomodoro - 16-Bit Retro Cartridge & Evidence-Based Recovery RPG (v13.0).
+publish_to: 'none'
+version: 13.0.0+13
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State, Routing & Utilities
+  flutter_riverpod: ^3.2.1
+  go_router: ^17.1.0
+  uuid: ^4.5.3
+  http: ^1.6.0
+  intl: ^0.20.2
+  clock: ^1.1.2
+
+  # UI, Typography, QR & Offline Retro SFX / Calm Audio
+  google_fonts: ^8.0.2
+  qr_flutter: ^4.1.0
+  audioplayers: ^6.5.1
+
+  # Local Persistence & Security
+  sqflite: ^2.4.2
+  sqflite_common_ffi: ^2.4.0+2
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  shared_preferences: ^2.5.4
+  flutter_secure_storage: ^10.0.0
+  local_auth: ^3.0.1
+  cryptography: ^2.9.0
+  crypto: ^3.0.7
+
+  # Desktop Window
+  window_manager: ^0.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/theme/
+    - assets/audio/
